@@ -7,6 +7,12 @@
     <title>Halaman Home</title>
 </head>
 <body>
+     <nav>
+        <a href="/about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/contact">Contact</a>
+    </nav>
+
     <h1>Halaman Home</h1>
 </body>
 </html>
