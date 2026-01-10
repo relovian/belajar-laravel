@@ -16,3 +16,8 @@ Route::get('/blog', function () {
 Route::get('/contact', function () {
     return view('contact', ["nama" => "Relovian"]);
 });
+
+Route::get('/todo', function () {
+    return view('todoApp.todoApp');
+});
+
