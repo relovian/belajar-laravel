@@ -14,5 +14,6 @@
     </nav>
 
     <h1>Halaman Home</h1>
+    <p>Halo {{ $nama }}</p>
 </body>
 </html>
