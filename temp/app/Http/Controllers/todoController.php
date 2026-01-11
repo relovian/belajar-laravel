@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\todo;
 
 class todoController extends Controller
 {
@@ -11,7 +12,9 @@ class todoController extends Controller
      */
     public function index()
     {
-        return view('todoApp.todoApp');
+        $todo = todo::all();
+        // print_r($todo);
+        return view('todoApp.todoApp', ['todo' => $todo]);
     }
 
     /**
@@ -19,7 +22,6 @@ class todoController extends Controller
      */
     public function create()
     {
-        //
     }
 
     /**
@@ -27,7 +29,13 @@ class todoController extends Controller
      */
     public function store(Request $request)
     {
-        //
+       $validated = $request->validate([
+            'task' => 'required|min:5',
+        ]);
+
+        todo::create($validated);
+
+        return redirect()->route('todo.index')->with("success", "List berhasil ditambahkan");
     }
 
     /**

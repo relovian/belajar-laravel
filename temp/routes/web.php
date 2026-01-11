@@ -18,5 +18,6 @@ Route::get('/contact', function () {
     return view('contact', ["nama" => "Relovian"]);
 });
 
-Route::get("/todo", [todoController::class, 'index']);
+Route::get("/todo", [todoController::class, 'index'])->name('todo.index');
+Route::post("/todo", [todoController::class, 'store'])->name('todo.store');
 
