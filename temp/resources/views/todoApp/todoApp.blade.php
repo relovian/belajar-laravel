@@ -9,8 +9,9 @@
 </head>
 
 <body class="bg-light">
-  
     
+    <x-navbar></x-navbar>
+
     <div class="container mt-4">
         @if ( session('success'))
 
